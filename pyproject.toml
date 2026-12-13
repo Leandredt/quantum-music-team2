@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-music"
+version = "0.1.0"
+description = "Apprendre une mélodie avec un circuit quantique variationnel (ESILV A5, Team 2)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "qiskit>=2.3.1,<2.4",  # 2.6.2 plante sous Streamlit : report/circuits.md
+    "qiskit-aer>=0.17,<0.18",
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+    "pylatexenc>=2.10",
+    "streamlit>=1.40",
+    "pandas>=2.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "nbformat>=5.10", "nbclient>=0.10", "ipykernel>=6.29"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
