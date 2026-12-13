@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-13",
+  "versions": {
+    "python": "3.12.14",
+    "qiskit": "2.3.1",
+    "qiskit_aer": "0.17.2"
+  },
+  "question": "encodage de la position dans l'ansatz reupload",
+  "departs_aleatoires": 3,
+  "plus_petit_L_a_100_pourcent": {
+    "Frère Jacques (8 notes) | 2πt/T": 3,
+    "Au clair de la lune (11 notes) | 2πt/T": 4,
+    "Frère Jacques (8 notes) | πt/T": 4,
+    "Au clair de la lune (11 notes) | πt/T": null
+  },
+  "resultats": {
+    "Frère Jacques (8 notes)": {
+      "2πt/T": [
+        {
+          "couches": 1,
+          "cnot": false,
+          "exactitude": 0.125
+        },
+        {
+          "couches": 2,
+          "cnot": false,
+          "exactitude": 0.75
+        },
+        {
+          "couches": 3,
+          "cnot": false,
+          "exactitude": 1.0
+        },
+        {
+          "couches": 4,
+          "cnot": false,
+          "exactitude": 1.0
+        },
+        {
+          "couches": 1,
+          "cnot": true,
+          "exactitude": 0.25
+        },
+        {
+          "couches": 2,
+          "cnot": true,
+          "exactitude": 0.875
+        },
+        {
+          "couches": 3,
+          "cnot": true,
+          "exactitude": 1.0
+        },
+        {
+          "couches": 4,
+          "cnot": true,
+          "exactitude": 1.0
+        }
+      ],
+      "πt/T": [
+        {
+          "couches": 1,
+          "cnot": false,
+          "exactitude": 0.5
+        },
+        {
+          "couches": 2,
+          "cnot": false,
+          "exactitude": 0.5
+        },
+        {
+          "couches": 3,
+          "cnot": false,
+          "exactitude": 0.25
+        },
+        {
+          "couches": 4,
+          "cnot": false,
+          "exactitude": 1.0
+        },
+        {
+          "couches": 1,
+          "cnot": true,
+          "exactitude": 0.25
+        },
+        {
+          "couches": 2,
+          "cnot": true,
+          "exactitude": 0.375
+        },
+        {
+          "couches": 3,
+          "cnot": true,
+          "exactitude": 0.875
+        },
+        {
+          "couches": 4,
+          "cnot": true,
+          "exactitude": 1.0
+        }
+      ]
+    },
+    "Au clair de la lune (11 notes)": {
+      "2πt/T": [
+        {
+          "couches": 1,
+          "cnot": false,
+          "exactitude": 0.45454545454545453
+        },
+        {
+          "couches": 2,
+          "cnot": false,
+          "exactitude": 0.6363636363636364
+        },
+        {
+          "couches": 3,
+          "cnot": false,
+          "exactitude": 0.6363636363636364
+        },
+        {
+          "couches": 4,
+          "cnot": false,
+          "exactitude": 0.9090909090909091
+        },
+        {
+          "couches": 1,
+          "cnot": true,
+          "exactitude": 0.5454545454545454
+        },
+        {
+          "couches": 2,
+          "cnot": true,
+          "exactitude": 0.6363636363636364
+        },
+        {
+          "couches": 3,
+          "cnot": true,
+          "exactitude": 0.8181818181818182
+        },
+        {
+          "couches": 4,
+          "cnot": true,
+          "exactitude": 1.0
+        }
+      ],
+      "πt/T": [
+        {
+          "couches": 1,
+          "cnot": false,
+          "exactitude": 0.5454545454545454
+        },
+        {
+          "couches": 2,
+          "cnot": false,
+          "exactitude": 0.45454545454545453
+        },
+        {
+          "couches": 3,
+          "cnot": false,
+          "exactitude": 0.5454545454545454
+        },
+        {
+          "couches": 4,
+          "cnot": false,
+          "exactitude": 0.7272727272727273
+        },
+        {
+          "couches": 1,
+          "cnot": true,
+          "exactitude": 0.5454545454545454
+        },
+        {
+          "couches": 2,
+          "cnot": true,
+          "exactitude": 0.6363636363636364
+        },
+        {
+          "couches": 3,
+          "cnot": true,
+          "exactitude": 0.7272727272727273
+        },
+        {
+          "couches": 4,
+          "cnot": true,
+          "exactitude": 0.9090909090909091
+        }
+      ]
+    }
+  },
+  "verifications": {
+    "Frère Jacques (8 notes) : 100 % de notes justes avec 2πt/T dès L = 3, avec πt/T dès L = 4": true,
+    "Au clair de la lune (11 notes) : 100 % de notes justes avec 2πt/T dès L = 4, avec πt/T jamais jusqu'à L = 4": true
+  },
+  "verifie": true
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-13",
+  "versions": {
+    "python": "3.12.14",
+    "qiskit": "2.3.1",
+    "qiskit_aer": "0.17.2"
+  },
+  "cible": {
+    "00": 0.5,
+    "01": 0.0,
+    "10": 0.0,
+    "11": 0.5
+  },
+  "grille_points": 32761,
+  "dvt_min_sans_cnot": 0.41670154529964987,
+  "angles_min_sans_cnot": [
+    1.1519173063162575,
+    1.117010721276371
+  ],
+  "borne_theorique": 0.41421356237309515,
+  "dvt_avec_cnot": 1.1102230246251565e-16,
+  "criteres": {
+    "sans CNOT : minimum sur la grille ≥ √2 − 1 (borne théorique)": true,
+    "sans CNOT : minimum à moins de 0,005 de √2 − 1": true,
+    "avec CNOT : cible atteinte exactement (DVT < 1e-12)": true
+  },
+  "verifie": true
+}
