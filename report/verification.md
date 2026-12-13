@@ -45,6 +45,7 @@ Pour tout relancer : `pytest` (moins d'une minute) puis les scripts de `experime
 |---|---|---|
 | Application réelle : les 4 onglets s'affichent ; changement d'ansatz, rechargement de la page et nouvelle session sans plantage du serveur | navigateur, serveur Streamlit local, 13 décembre 2026 | vérifié |
 | Figures lisibles : pas de chevauchement, titres exacts | relecture des 6 images de `figures/` | vérifié |
+| Intégration continue GitHub (Ubuntu, Python 3.12) : ruff propre, 86 tests passent | exécution n° 49137524849, 13 décembre 2026 | vérifié |
 
 ## 4. Écarts constatés et corrigés (pour mémoire)
 
@@ -60,5 +61,4 @@ Pour tout relancer : `pytest` (moins d'une minute) puis les scripts de `experime
 - Démonstration analytique que le minimum sans CNOT vaut exactement √2 − 1 (trouvé
   numériquement ; l'impossibilité d'atteindre 0 est, elle, démontrée).
 - Généralisation à d'autres mélodies, à plus de 11 notes, ou à 3 qubits.
-- Intégration continue GitHub : vérifiée seulement après le premier envoi du dépôt.
 - Onglet audio de l'application : il attend le module de Thomas.
